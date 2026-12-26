@@ -1,0 +1,181 @@
+store,sku,daily_sales_units,stock_units,days_of_cover,unit_cost,stock_value,status
+Salt Lake,Milk 500ml,44,62,1.4,474,29388,Reorder
+Salt Lake,Bread,136,492,3.6,577,283884,Healthy
+Salt Lake,Eggs 12pc,101,187,1.9,576,107712,Reorder
+Salt Lake,Rice 5kg,99,48,0.5,136,6528,Reorder
+Salt Lake,Atta 10kg,127,109,0.9,374,40766,Reorder
+Salt Lake,Onion 1kg,65,182,2.8,408,74256,Healthy
+Salt Lake,Tomato 500g,21,29,1.4,624,18096,Reorder
+Salt Lake,Banana 1doz,131,761,5.8,306,232866,Overstock
+Salt Lake,Curd 400g,21,40,1.9,548,21920,Reorder
+Salt Lake,Paneer 200g,138,687,5.0,614,421818,Healthy
+Salt Lake,Chicken 500g,131,134,1.0,56,7504,Reorder
+Salt Lake,Maggi 12pc,34,180,5.3,519,93420,Overstock
+Salt Lake,Coffee 200g,123,519,4.2,587,304653,Healthy
+Salt Lake,Tea 500g,124,475,3.8,394,187150,Healthy
+Salt Lake,Sugar 1kg,72,423,5.9,256,108288,Overstock
+Salt Lake,Oil 1L,27,48,1.8,478,22944,Reorder
+Salt Lake,Detergent,71,138,1.9,546,75348,Reorder
+Salt Lake,Shampoo,135,548,4.1,613,335924,Healthy
+Salt Lake,Soap 4pc,113,349,3.1,231,80619,Healthy
+Salt Lake,Biscuits,74,356,4.8,292,103952,Healthy
+Salt Lake,Chips,16,76,4.8,278,21128,Healthy
+Salt Lake,Cold Drink 750ml,24,134,5.6,351,47034,Overstock
+Salt Lake,Ice Cream,14,36,2.6,435,15660,Healthy
+Salt Lake,Cheese Slices,16,67,4.2,314,21038,Healthy
+Salt Lake,Butter 100g,134,279,2.1,531,148149,Healthy
+Salt Lake,Dal 1kg,116,218,1.9,142,30956,Reorder
+Salt Lake,Salt 1kg,114,110,1.0,281,30910,Reorder
+Salt Lake,Soap,24,55,2.3,643,35365,Healthy
+Salt Lake,Floor Cleaner,74,342,4.6,642,219564,Healthy
+Salt Lake,Diapers,116,183,1.6,109,19947,Reorder
+New Town,Milk 500ml,70,305,4.4,317,96685,Healthy
+New Town,Bread,60,226,3.8,407,91982,Healthy
+New Town,Eggs 12pc,98,241,2.5,467,112547,Healthy
+New Town,Rice 5kg,64,360,5.6,413,148680,Overstock
+New Town,Atta 10kg,47,204,4.3,30,6120,Healthy
+New Town,Onion 1kg,72,388,5.4,217,84196,Overstock
+New Town,Tomato 500g,127,59,0.5,587,34633,Reorder
+New Town,Banana 1doz,19,8,0.4,633,5064,Reorder
+New Town,Curd 400g,44,57,1.3,316,18012,Reorder
+New Town,Paneer 200g,86,259,3.0,383,99197,Healthy
+New Town,Chicken 500g,111,605,5.5,263,159115,Overstock
+New Town,Maggi 12pc,36,49,1.4,325,15925,Reorder
+New Town,Coffee 200g,24,74,3.1,438,32412,Healthy
+New Town,Tea 500g,65,106,1.6,158,16748,Reorder
+New Town,Sugar 1kg,85,477,5.6,517,246609,Overstock
+New Town,Oil 1L,65,274,4.2,350,95900,Healthy
+New Town,Detergent,76,222,2.9,103,22866,Healthy
+New Town,Shampoo,80,100,1.2,311,31100,Reorder
+New Town,Soap 4pc,90,375,4.2,42,15750,Healthy
+New Town,Biscuits,82,207,2.5,255,52785,Healthy
+New Town,Chips,24,32,1.3,620,19840,Reorder
+New Town,Cold Drink 750ml,98,532,5.4,525,279300,Overstock
+New Town,Ice Cream,38,87,2.3,487,42369,Healthy
+New Town,Cheese Slices,115,134,1.2,254,34036,Reorder
+New Town,Butter 100g,76,149,2.0,53,7897,Reorder
+New Town,Dal 1kg,116,163,1.4,229,37327,Reorder
+New Town,Salt 1kg,75,262,3.5,518,135716,Healthy
+New Town,Soap,67,47,0.7,123,5781,Reorder
+New Town,Floor Cleaner,66,256,3.9,635,162560,Healthy
+New Town,Diapers,26,49,1.9,29,1421,Reorder
+Garia,Milk 500ml,24,125,5.2,437,54625,Overstock
+Garia,Bread,43,170,4.0,592,100640,Healthy
+Garia,Eggs 12pc,42,38,0.9,51,1938,Reorder
+Garia,Rice 5kg,126,280,2.2,130,36400,Healthy
+Garia,Atta 10kg,64,343,5.4,562,192766,Overstock
+Garia,Onion 1kg,50,106,2.1,248,26288,Healthy
+Garia,Tomato 500g,83,166,2.0,323,53618,Healthy
+Garia,Banana 1doz,132,359,2.7,609,218631,Healthy
+Garia,Curd 400g,55,28,0.5,575,16100,Reorder
+Garia,Paneer 200g,82,317,3.9,183,58011,Healthy
+Garia,Chicken 500g,60,143,2.4,526,75218,Healthy
+Garia,Maggi 12pc,85,381,4.5,263,100203,Healthy
+Garia,Coffee 200g,19,12,0.6,145,1740,Reorder
+Garia,Tea 500g,96,430,4.5,113,48590,Healthy
+Garia,Sugar 1kg,55,64,1.2,473,30272,Reorder
+Garia,Oil 1L,24,129,5.4,129,16641,Overstock
+Garia,Detergent,94,267,2.8,502,134034,Healthy
+Garia,Shampoo,9,49,5.4,365,17885,Overstock
+Garia,Soap 4pc,75,140,1.9,176,24640,Reorder
+Garia,Biscuits,10,26,2.6,427,11102,Healthy
+Garia,Chips,104,485,4.7,227,110095,Healthy
+Garia,Cold Drink 750ml,87,247,2.8,28,6916,Healthy
+Garia,Ice Cream,64,364,5.7,206,74984,Overstock
+Garia,Cheese Slices,64,309,4.8,339,104751,Healthy
+Garia,Butter 100g,42,215,5.1,500,107500,Overstock
+Garia,Dal 1kg,139,779,5.6,98,76342,Overstock
+Garia,Salt 1kg,43,62,1.4,294,18228,Reorder
+Garia,Soap,33,160,4.8,310,49600,Healthy
+Garia,Floor Cleaner,70,271,3.9,381,103251,Healthy
+Garia,Diapers,70,364,5.2,208,75712,Overstock
+Dum Dum,Milk 500ml,32,104,3.2,388,40352,Healthy
+Dum Dum,Bread,11,35,3.2,530,18550,Healthy
+Dum Dum,Eggs 12pc,105,609,5.8,243,147987,Overstock
+Dum Dum,Rice 5kg,21,34,1.6,186,6324,Reorder
+Dum Dum,Atta 10kg,60,158,2.6,453,71574,Healthy
+Dum Dum,Onion 1kg,109,150,1.4,113,16950,Reorder
+Dum Dum,Tomato 500g,37,192,5.2,365,70080,Overstock
+Dum Dum,Banana 1doz,76,365,4.8,648,236520,Healthy
+Dum Dum,Curd 400g,47,197,4.2,149,29353,Healthy
+Dum Dum,Paneer 200g,14,18,1.3,149,2682,Reorder
+Dum Dum,Chicken 500g,39,50,1.3,130,6500,Reorder
+Dum Dum,Maggi 12pc,79,203,2.6,64,12992,Healthy
+Dum Dum,Coffee 200g,58,321,5.5,213,68373,Overstock
+Dum Dum,Tea 500g,111,188,1.7,562,105656,Reorder
+Dum Dum,Sugar 1kg,63,210,3.3,345,72450,Healthy
+Dum Dum,Oil 1L,119,335,2.8,275,92125,Healthy
+Dum Dum,Detergent,22,83,3.8,76,6308,Healthy
+Dum Dum,Shampoo,110,343,3.1,342,117306,Healthy
+Dum Dum,Soap 4pc,90,465,5.2,604,280860,Overstock
+Dum Dum,Biscuits,15,49,3.3,264,12936,Healthy
+Dum Dum,Chips,63,222,3.5,264,58608,Healthy
+Dum Dum,Cold Drink 750ml,32,112,3.5,583,65296,Healthy
+Dum Dum,Ice Cream,79,403,5.1,615,247845,Overstock
+Dum Dum,Cheese Slices,48,151,3.1,212,32012,Healthy
+Dum Dum,Butter 100g,47,45,1.0,296,13320,Reorder
+Dum Dum,Dal 1kg,134,391,2.9,204,79764,Healthy
+Dum Dum,Salt 1kg,14,77,5.5,546,42042,Overstock
+Dum Dum,Soap,70,54,0.8,275,14850,Reorder
+Dum Dum,Floor Cleaner,17,64,3.8,579,37056,Healthy
+Dum Dum,Diapers,27,25,0.9,566,14150,Reorder
+Behala,Milk 500ml,90,46,0.5,536,24656,Reorder
+Behala,Bread,86,498,5.8,575,286350,Overstock
+Behala,Eggs 12pc,17,57,3.4,428,24396,Healthy
+Behala,Rice 5kg,122,569,4.7,404,229876,Healthy
+Behala,Atta 10kg,14,26,1.9,526,13676,Reorder
+Behala,Onion 1kg,60,158,2.6,180,28440,Healthy
+Behala,Tomato 500g,51,104,2.0,312,32448,Healthy
+Behala,Banana 1doz,67,399,6.0,256,102144,Overstock
+Behala,Curd 400g,85,271,3.2,398,107858,Healthy
+Behala,Paneer 200g,126,366,2.9,327,119682,Healthy
+Behala,Chicken 500g,71,81,1.1,28,2268,Reorder
+Behala,Maggi 12pc,89,459,5.2,467,214353,Overstock
+Behala,Coffee 200g,9,50,5.6,329,16450,Overstock
+Behala,Tea 500g,54,22,0.4,113,2486,Reorder
+Behala,Sugar 1kg,10,14,1.4,370,5180,Reorder
+Behala,Oil 1L,81,245,3.0,192,47040,Healthy
+Behala,Detergent,85,86,1.0,147,12642,Reorder
+Behala,Shampoo,54,165,3.1,51,8415,Healthy
+Behala,Soap 4pc,138,610,4.4,596,363560,Healthy
+Behala,Biscuits,103,95,0.9,397,37715,Reorder
+Behala,Chips,43,168,3.9,408,68544,Healthy
+Behala,Cold Drink 750ml,112,487,4.3,71,34577,Healthy
+Behala,Ice Cream,126,750,6.0,347,260250,Overstock
+Behala,Cheese Slices,107,111,1.0,113,12543,Reorder
+Behala,Butter 100g,72,274,3.8,443,121382,Healthy
+Behala,Dal 1kg,118,422,3.6,194,81868,Healthy
+Behala,Salt 1kg,28,38,1.4,639,24282,Reorder
+Behala,Soap,128,130,1.0,408,53040,Reorder
+Behala,Floor Cleaner,131,430,3.3,519,223170,Healthy
+Behala,Diapers,73,152,2.1,120,18240,Healthy
+Howrah,Milk 500ml,60,167,2.8,527,88009,Healthy
+Howrah,Bread,68,219,3.2,620,135780,Healthy
+Howrah,Eggs 12pc,68,93,1.4,356,33108,Reorder
+Howrah,Rice 5kg,11,50,4.5,578,28900,Healthy
+Howrah,Atta 10kg,90,119,1.3,98,11662,Reorder
+Howrah,Onion 1kg,32,152,4.8,351,53352,Healthy
+Howrah,Tomato 500g,13,10,0.8,488,4880,Reorder
+Howrah,Banana 1doz,53,309,5.8,456,140904,Overstock
+Howrah,Curd 400g,82,286,3.5,402,114972,Healthy
+Howrah,Paneer 200g,93,321,3.5,418,134178,Healthy
+Howrah,Chicken 500g,94,331,3.5,163,53953,Healthy
+Howrah,Maggi 12pc,92,339,3.7,482,163398,Healthy
+Howrah,Coffee 200g,49,208,4.2,322,66976,Healthy
+Howrah,Tea 500g,55,23,0.4,562,12926,Reorder
+Howrah,Sugar 1kg,17,56,3.3,576,32256,Healthy
+Howrah,Oil 1L,96,417,4.3,276,115092,Healthy
+Howrah,Detergent,40,81,2.0,645,52245,Healthy
+Howrah,Shampoo,32,174,5.4,522,90828,Overstock
+Howrah,Soap 4pc,124,655,5.3,152,99560,Overstock
+Howrah,Biscuits,130,489,3.8,606,296334,Healthy
+Howrah,Chips,93,84,0.9,147,12348,Reorder
+Howrah,Cold Drink 750ml,117,176,1.5,401,70576,Reorder
+Howrah,Ice Cream,136,434,3.2,146,63364,Healthy
+Howrah,Cheese Slices,102,193,1.9,266,51338,Reorder
+Howrah,Butter 100g,45,128,2.8,469,60032,Healthy
+Howrah,Dal 1kg,16,18,1.1,353,6354,Reorder
+Howrah,Salt 1kg,35,23,0.7,578,13294,Reorder
+Howrah,Soap,56,66,1.2,529,34914,Reorder
+Howrah,Floor Cleaner,107,68,0.6,443,30124,Reorder
+Howrah,Diapers,116,169,1.5,35,5915,Reorder
